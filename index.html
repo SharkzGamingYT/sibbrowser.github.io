@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-I-B Browser</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- STARFIELD -->
+<div id="stars"></div>
+<div id="stars2"></div>
+<div id="stars3"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>S-I-B Browser</h1>
+  <p>Explore the Web. Safely. Securely. Seamlessly.</p>
+  <div class="buttons">
+    <a href="#" id="downloadBtn">Download for Windows</a>
+    <a href="#" id="openBtn">Open in Browser</a>
+    <a href="#">Learn More</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature-card">
+    <img src="https://img.icons8.com/color/96/rocket.png" alt="Fast"/>
+    <h3>Blazing Fast</h3>
+    <p>Enjoy lightning-speed browsing with optimized rendering and minimal lag.</p>
+  </div>
+  <div class="feature-card">
+    <img src="https://img.icons8.com/color/96/shield.png" alt="Secure"/>
+    <h3>Secure & Private</h3>
+    <p>Your data stays safe with advanced privacy protections and encryption.</p>
+  </div>
+  <div class="feature-card">
+    <img src="https://img.icons8.com/color/96/palette.png" alt="Custom"/>
+    <h3>Customizable</h3>
+    <p>Personalize themes, backgrounds, and quick links to your style.</p>
+  </div>
+  <div class="feature-card">
+    <img src="https://img.icons8.com/color/96/cloud.png" alt="Sync"/>
+    <h3>Cloud Sync</h3>
+    <p>Sync bookmarks and settings across devices seamlessly and securely.</p>
+  </div>
+</section>
+
+<footer>
+&copy; 2025 S-I-B Browser. All Rights Reserved.
+</footer>
+
+<script>
+// Download function
+function downloadFile(url){
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = url.split('/').pop();
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+}
+
+// Open in browser function
+function openInBrowser(url){
+    window.open(url, '_blank');
+}
+
+// Event listeners
+document.getElementById('downloadBtn').addEventListener('click', e=>{
+    e.preventDefault();
+    downloadFile('SIBBrowser.exe'); // replace with your file path
+});
+document.getElementById('openBtn').addEventListener('click', e=>{
+    e.preventDefault();
+    openInBrowser('https://sharkzgamingyt.github.io/sibsafensecure.github.io'); // replace with your URL
+});
+</script>
+
+</body>
+</html>
